@@ -1,0 +1,20 @@
+{
+  "name": "synaptix",
+  "version": "1.0.2",
+  "description": "Summarise, search and correct meetings Synaptix.app recorded on your Mac.",
+  "author": {
+    "name": "Synaptix Labs",
+    "url": "https://ai.saidsef.co.uk"
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/saidsef/synaptix-plugin",
+  "keywords": [
+    "meetings",
+    "transcripts",
+    "action items",
+    "macOS"
+  ],
+  "network": {
+    "hosts": []
+  }
+}
