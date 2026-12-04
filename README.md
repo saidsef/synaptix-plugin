@@ -6,9 +6,17 @@ Synaptix records meetings on your Mac and transcribes them on-device. This plugi
 
 - A Mac with Apple silicon and macOS 26 or later
 - Synaptix.app from the Mac App Store, in your Applications folder, with an active subscription
-- Claude Code, or a Cowork session on your Mac
+- Claude Code on your Mac
 
-Chat in Claude Desktop, on the web and on phones cannot reach a server on your Mac.
+Chat in Claude Desktop, on the web and on phones cannot reach a server on your Mac through this plugin.
+
+## Setup
+
+Connect the Synaptix server to Claude Code once, then start a new Claude Code session:
+
+```
+claude mcp add --transport stdio --scope user synaptix -- /Applications/Synaptix.app/Contents/MacOS/synaptix mcp
+```
 
 ## Skills
 

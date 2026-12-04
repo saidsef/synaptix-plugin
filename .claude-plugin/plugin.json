@@ -1,6 +1,6 @@
 {
   "name": "synaptix",
-  "version": "1.0.2",
+  "version": "2.0.0",
   "description": "Summarise, search and correct meetings Synaptix.app recorded on your Mac.",
   "author": {
     "name": "Synaptix Labs",
@@ -13,8 +13,5 @@
     "transcripts",
     "action items",
     "macOS"
-  ],
-  "network": {
-    "hosts": []
-  }
+  ]
 }
