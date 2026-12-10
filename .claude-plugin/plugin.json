@@ -1,7 +1,7 @@
 {
   "name": "synaptix",
-  "version": "2.0.2",
-  "description": "Summarise, search and correct meetings Synaptix.app recorded on your Mac. Tell everyone in a meeting before you record it.",
+  "version": "2.0.3",
+  "description": "Summarise, search and correct meetings that the Synaptix app recorded on your Mac. Tell everyone in a meeting before you record it.",
   "author": {
     "name": "Synaptix Labs",
     "url": "https://ai.saidsef.co.uk"
@@ -9,8 +9,6 @@
   "license": "Apache-2.0",
   "homepage": "https://github.com/saidsef/synaptix-plugin",
   "repository": "https://github.com/saidsef/synaptix-plugin",
-  "documentationUrl": "https://github.com/saidsef/synaptix-plugin#readme",
-  "supportUrl": "https://ai.saidsef.co.uk/home#contact",
   "keywords": [
     "meetings",
     "transcripts",

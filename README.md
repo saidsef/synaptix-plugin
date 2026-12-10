@@ -1,18 +1,18 @@
 # Synaptix for Claude
 
-Synaptix records meetings on your Mac and transcribes them on-device. This plugin lets Claude read, search and correct those meetings through the MCP server inside Synaptix.app.
+Synaptix records meetings on your Mac and transcribes them on-device. This plugin lets Claude read, search and correct those meetings through the MCP server inside the Synaptix app.
 
 ## Requirements
 
 - A Mac with Apple silicon and macOS 26 or later
-- Synaptix.app from the Mac App Store, in your Applications folder, with an active subscription
+- The Synaptix app from the Mac App Store, in your Applications folder, with an active subscription
 - Claude Code on your Mac
 
 Chat in Claude Desktop, on the web and on phones cannot reach a server on your Mac through this plugin.
 
 ## Recording other people
 
-Synaptix records what everyone in a meeting says. Recording other people requires their consent in many jurisdictions. Synaptix does not trigger the recording notices of meeting services. Tell everyone in the meeting before you start. Synaptix.app asks you to acknowledge this during setup, and a red dot on its menu bar icon shows while it records.
+Synaptix records what everyone in a meeting says. Recording other people requires their consent in many jurisdictions. Synaptix does not trigger the recording notices of meeting services. Tell everyone in the meeting before you start. The Synaptix app asks you to acknowledge this during setup, and a red dot on its menu bar icon shows while it records.
 
 ## Skills
 
@@ -34,12 +34,12 @@ Claude asks you to confirm each change before editing a meeting.
 
 ## Subscription
 
-Synaptix.app sells its subscription through the Mac App Store. This plugin does not sell anything. Without an active subscription, each tool asks you to open Synaptix.app to subscribe or restore a purchase.
+The Synaptix app sells its subscription through the Mac App Store. This plugin does not sell anything. Without an active subscription, each tool asks you to open the Synaptix app to subscribe or restore a purchase.
 
 ## Privacy
 
-Synaptix does not send meeting data to its developer. Synaptix tools return meetings to Claude, which reads them under the terms of your Claude account. Synaptix publishes its privacy policy at https://ai.saidsef.co.uk/synaptix-privacy.
+Synaptix does not send meeting data to its developer. Synaptix tools return meetings to Claude, which reads them under the terms of your Claude account. The privacy policy on the developer's website describes how Synaptix handles data.
 
 ## Licence
 
-Plugin files are available under the Apache License 2.0. Synaptix.app has its own licence terms.
+Plugin files are available under the Apache 2.0 licence. The Synaptix app has its own licence terms.
