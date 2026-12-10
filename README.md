@@ -10,13 +10,9 @@ Synaptix records meetings on your Mac and transcribes them on-device. This plugi
 
 Chat in Claude Desktop, on the web and on phones cannot reach a server on your Mac through this plugin.
 
-## Setup
+## Recording other people
 
-Connect the Synaptix server to Claude Code once, then start a new Claude Code session:
-
-```
-claude mcp add --transport stdio --scope user synaptix -- /Applications/Synaptix.app/Contents/MacOS/synaptix mcp
-```
+Synaptix records what everyone in a meeting says. Recording other people requires their consent in many jurisdictions. Synaptix does not trigger the recording notices of meeting services. Tell everyone in the meeting before you start. Synaptix.app asks you to acknowledge this during setup, and a red dot on its menu bar icon shows while it records.
 
 ## Skills
 
@@ -26,7 +22,7 @@ claude mcp add --transport stdio --scope user synaptix -- /Applications/Synaptix
 | `action-items` | List open action items, add one or mark one done |
 | `find-in-meetings` | Find what people said about a topic across meetings |
 | `correct-transcript` | Fix a speaker name, a misheard word or a meeting title |
-| `setup` | Connect Synaptix when its tools are missing or report a problem |
+| `setup` | Explain what Synaptix needs when its tools are missing or report a problem |
 
 Claude asks you to confirm each change before editing a meeting.
 

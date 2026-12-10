@@ -1,7 +1,7 @@
 {
   "name": "synaptix",
-  "version": "2.0.1",
-  "description": "Summarise, search and correct meetings Synaptix.app recorded on your Mac.",
+  "version": "2.0.2",
+  "description": "Summarise, search and correct meetings Synaptix.app recorded on your Mac. Tell everyone in a meeting before you record it.",
   "author": {
     "name": "Synaptix Labs",
     "url": "https://ai.saidsef.co.uk"
