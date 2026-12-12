@@ -22,6 +22,9 @@ Synaptix records what everyone in a meeting says. Recording other people require
 | `action-items` | List open action items, add one or mark one done |
 | `find-in-meetings` | Find what people said about a topic across meetings |
 | `correct-transcript` | Fix a speaker name, a misheard word or a meeting title |
+| `prepare-for-meeting` | Prepare for a meeting with named people or about a topic |
+| `review-meetings` | Review the meetings of a period with their decisions and open action items |
+| `draft-follow-up` | Draft a follow-up message after a meeting for you to send |
 | `setup` | Explain what Synaptix needs when its tools are missing or report a problem |
 
 Claude asks you to confirm each change before editing a meeting.
