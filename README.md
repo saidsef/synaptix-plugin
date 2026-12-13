@@ -1,6 +1,6 @@
 # Synaptix for Claude
 
-Synaptix records meetings on your Mac and transcribes them on-device. This plugin lets Claude read, search and correct those meetings through the MCP server inside the Synaptix app.
+Synaptix records meetings on your Mac and transcribes them on-device. This plugin lets Claude read, search and correct those meetings through the Synaptix app.
 
 ## Requirements
 
@@ -8,7 +8,7 @@ Synaptix records meetings on your Mac and transcribes them on-device. This plugi
 - The Synaptix app from the Mac App Store, in your Applications folder, with an active subscription
 - Claude Code on your Mac
 
-Chat in Claude Desktop, on the web and on phones cannot reach a server on your Mac through this plugin.
+Chat in Claude Desktop, on the web and on phones cannot reach Synaptix on your Mac through this plugin.
 
 ## Recording other people
 

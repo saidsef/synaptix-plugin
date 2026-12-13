@@ -1,13 +1,13 @@
 ---
 name: setup
-description: Explain what Synaptix needs when Synaptix tools are missing, Claude cannot start the Synaptix server, or a Synaptix tool reports that a subscription is needed.
+description: Explain what Synaptix needs when Synaptix tools are missing or do not start, or when a Synaptix tool reports that a subscription is needed.
 ---
 
 # Set up Synaptix
 
 Synaptix records and transcribes meetings on a Mac with Apple silicon and macOS 26 or later. Its tools read meetings that the Synaptix app stored, and they work in Claude Code on the same Mac.
 
-When Synaptix tools are missing or Claude cannot start the server:
+When Synaptix tools are missing or do not start:
 
 1. Ask the user to get the Synaptix app from the Mac App Store and open it once.
 2. When the Synaptix app sits outside the Applications folder, ask the user to move it there.
