@@ -10,7 +10,7 @@ description: Find what people said about a topic across meetings Synaptix record
 3. Call `get_transcript` when a match needs more of its meeting.
 4. Give each quote with its meeting title, date, speaker and turn time. Where transcript and analysis differ, quote the transcript.
 
-Each search word matches the start of a word, and searches ignore case and accents.
+Each search word matches the start of a word, and searches ignore case and accents. Set `meetingId` on either search to look in one meeting only.
 
 This skill only reads meetings.
 

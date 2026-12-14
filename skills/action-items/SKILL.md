@@ -5,9 +5,10 @@ description: List open action items from meetings Synaptix recorded on this Mac,
 
 # Action items
 
-1. Call `list_action_items`. Set `since` for a date range and `owner` for one person. Each item carries `done`, its meeting title and that meeting's start time.
-2. Show open items first, grouped by meeting and newest first, with owners and due dates. Leave out done items unless asked for them.
-3. When asked whether someone agreed to an item, check the transcript with `search_transcripts` or `get_transcript`, and quote that turn.
+1. Call `list_action_items` with `done` set to false. Set `since` for a date range and `owner` for one person. Each item carries its meeting title and that meeting's start time.
+2. Show the items grouped by meeting and newest first, with owners and due dates. When the user asks for done items as well, call it again without `done`.
+3. When `nextOffset` is present, say that more items remain. Ask whether to read on with `offset` set to `nextOffset`, or to narrow the list with `since` or `owner`.
+4. When asked whether someone agreed to an item, check the transcript with `search_transcripts` or `get_transcript`, and quote that turn.
 
 To add or change an item:
 

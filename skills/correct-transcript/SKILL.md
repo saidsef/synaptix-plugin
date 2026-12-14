@@ -5,7 +5,7 @@ description: Correct a speaker name, misheard word or meeting title in a meeting
 
 # Correct a transcript
 
-1. Find the meeting with `list_meetings`, and its turns with `search_transcripts` or `get_transcript`.
+1. Find the meeting with `list_meetings`, and its turns with `search_transcripts` and `meetingId` set to that meeting, or with `get_transcript`.
 2. Work out the exact change.
    - For a wrong speaker, collect `turnIds` and the correct name for `set_speaker`.
    - For a word misheard in many turns, choose `find` and `replace` text for `replace_in_transcript`. Set `turnIds` when only some turns need it.

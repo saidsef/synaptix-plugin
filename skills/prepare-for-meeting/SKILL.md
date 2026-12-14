@@ -9,10 +9,10 @@ Synaptix keeps meetings the user recorded on this Mac. Each transcript is the so
 
 1. Ask for the people or the topic when the request names neither.
 2. For a topic, call `search_transcripts` with its key words and `context` set to 1. Call `search_analysis` with the same words for earlier decisions and action items. When a search finds nothing, try `match` set to `any`, or other names people use for the topic.
-3. Search does not match speaker names. To find meetings with a person, call `list_meetings`, then call `get_meeting` on the newest meetings and keep those whose `speakers` include the person. Stop after three matches or ten meetings.
-4. Call `list_action_items` with `owner` set to each person to find what they still owe.
-5. Take at most the three newest related meetings unless the user asks for more. Call `get_meeting` for the analysis of each one not read yet.
-6. Check every decision before you report it. Search its key words with `search_transcripts`, or read its meeting with `get_transcript`, and take the turn time from the matching turn. `search_transcripts` searches every meeting and does not take a meeting ID. Leave out a decision that the transcript does not support, and give the number left out.
+3. Search does not match speaker names. To find meetings with a person, call `list_meetings` with `limit` set to 50, and keep the three newest meetings whose `speakers` include the person.
+4. Call `list_action_items` with `owner` set to each person and `done` set to false to find what they still owe.
+5. Take at most the three newest related meetings unless the user asks for more. Call `get_meeting` for the analysis of each.
+6. Check every decision before you report it. Search its key words with `search_transcripts` and `meetingId` set to its meeting, or read its meeting with `get_transcript`, and take the turn time from the matching turn. Leave out a decision that the transcript does not support, and give the number left out.
 7. Write a short brief:
    - when the topic or the people last came up, with the meeting title and date
    - decisions, each with its meeting title and turn time
